@@ -1,0 +1,6 @@
+submission: 01a22ce6-6faa-7294-a4f9-97ccda97fa2f
+competition: u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9
+repo: https://github.com/shelbyxxx1/funniest-deadline-excuse
+commit: 73deec3fcec60b8d5a464d0589c5b8db67e8ff84
+title: Mistaken for the groom at a wedding
+submitted: 2026-11-30T14:40:29Z
